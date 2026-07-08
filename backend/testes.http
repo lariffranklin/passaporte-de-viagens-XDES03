@@ -1,0 +1,57 @@
+@url = http://localhost:3001
+
+### 1. Criar usuario
+POST {{url}}/auth/create
+Content-Type: application/json
+
+{
+  "usuario": "larissa",
+  "email": "larissa@email.com",
+  "senha": "123456"
+}
+
+### 2. Login (guarda o cookie do token automaticamente)
+POST {{url}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "larissa@email.com",
+  "senha": "123456"
+}
+
+### 3. Criar pais (precisa estar logada - usa o cookie)
+POST {{url}}/paises
+Content-Type: application/json
+
+{
+  "nome": "Japao",
+  "bandeira": "https://flagcdn.com/jp.svg",
+  "capital": "Toquio",
+  "regiao": "Asia",
+  "anotacao": "Quero ver as cerejeiras na primavera"
+}
+
+### 4. Listar todos os meus paises
+GET {{url}}/paises
+
+### 5. Buscar um pais por id
+GET {{url}}/paises/1
+
+### 6. Atualizar um pais
+PUT {{url}}/paises/1
+Content-Type: application/json
+
+{
+  "nome": "Japao",
+  "bandeira": "https://flagcdn.com/jp.svg",
+  "capital": "Toquio",
+  "regiao": "Asia",
+  "anotacao": "Atualizei minha anotacao!"
+}
+
+### 7. Excluir um pais
+DELETE {{url}}/paises/1
+
+### 8. (Teste de seguranca) Sem login, /paises deve dar erro
+# Rode o logout abaixo e depois tente a requisicao 4 de novo
+POST {{url}}/auth/logout
