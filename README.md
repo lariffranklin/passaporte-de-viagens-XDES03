@@ -6,6 +6,17 @@ sua própria lista, protegida por login.
 
 > Projeto final da disciplina **XDES03 — Programação Web** (UNIFEI, 2026.1).
 
+## 📸 Telas
+
+### Minha Lista
+![Tela Minha Lista](screenshots/minha-lista.png)
+
+### Explorar países
+![Tela Explorar países](screenshots/explorar.png)
+
+### Login
+![Tela de Login](screenshots/login.png)
+
 ## ✨ Funcionalidades
 
 - **Cadastro e login** de usuários (senha com hash + JWT em cookie `httpOnly`).
