@@ -1,0 +1,46 @@
+.header {
+  background-color: var(--oceano);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  height: 4.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+
+  ul {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+    height: 100%;
+  }
+
+  a {
+    color: #fff;
+    font-weight: 600;
+    transition: opacity 0.2s;
+  }
+
+  a:hover {
+    opacity: 0.75;
+  }
+
+  nav li:first-child a {
+    font-size: 1.3rem;
+    font-weight: 700;
+  }
+
+  button {
+    background-color: var(--coral);
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: opacity 0.2s;
+  }
+
+  button:hover {
+    opacity: 0.85;
+  }
+}

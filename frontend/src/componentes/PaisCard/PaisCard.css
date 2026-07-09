@@ -1,0 +1,87 @@
+.card {
+  background: #fff;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  box-shadow: 0 0.1rem 0.5rem rgba(0, 0, 0, 0.08);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.14);
+}
+
+.card-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid var(--borda);
+}
+
+.card-body {
+  padding: 1rem;
+  flex: 1;
+}
+
+.card-body h2 {
+  color: var(--oceano);
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.card-body p {
+  font-size: 0.9rem;
+  color: var(--cinza);
+  margin-bottom: 0.25rem;
+}
+
+.card-body .anotacao {
+  margin-top: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  background: var(--fundo);
+  border-left: 3px solid var(--ceu);
+  border-radius: 6px;
+  font-style: italic;
+  color: var(--texto);
+}
+
+.btn-acoes {
+  display: flex;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-top: 1px solid var(--borda);
+}
+
+.btn-acoes a,
+.btn-acoes button {
+  flex: 1;
+  text-align: center;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+
+.btn-acoes a {
+  background: var(--oceano);
+  color: #fff;
+}
+
+.btn-acoes button {
+  background: #dc2626;
+  color: #fff;
+}
+
+.btn-acoes a:hover,
+.btn-acoes button:hover {
+  opacity: 0.8;
+}

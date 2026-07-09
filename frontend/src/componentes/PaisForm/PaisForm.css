@@ -1,0 +1,65 @@
+.pais-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 30rem;
+  width: 100%;
+  margin: 4rem auto;
+  padding: 2.5rem 2rem;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+}
+
+.pais-form h1 {
+  color: var(--oceano);
+  margin-bottom: 0.5rem;
+}
+
+.pais-form > p {
+  color: var(--cinza);
+  font-size: 0.95rem;
+}
+
+.pais-form .form-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.pais-form label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.pais-form textarea {
+  padding: 0.8rem;
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.pais-form textarea:focus {
+  outline: none;
+  border-color: var(--ceu);
+}
+
+.pais-form button {
+  margin-top: 0.75rem;
+  padding: 0.85rem;
+  background: var(--oceano);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: opacity 0.2s;
+}
+
+.pais-form button:hover {
+  opacity: 0.9;
+}

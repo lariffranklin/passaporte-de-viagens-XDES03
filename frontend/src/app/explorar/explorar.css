@@ -1,0 +1,116 @@
+.explorar {
+  max-width: 1100px;
+  width: 100%;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+
+.explorar h1 {
+  color: var(--oceano);
+  font-size: 1.9rem;
+}
+
+.explorar > p {
+  color: var(--cinza);
+  margin-top: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.busca {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.busca input {
+  flex: 1;
+  padding: 0.85rem;
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.busca input:focus {
+  outline: none;
+  border-color: var(--ceu);
+}
+
+.busca button {
+  padding: 0.85rem 1.6rem;
+  background: var(--oceano);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.busca button:hover {
+  opacity: 0.9;
+}
+
+.explorar .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.explorar .card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  box-shadow: 0 0.1rem 0.5rem rgba(0, 0, 0, 0.08);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.explorar .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.14);
+}
+
+.explorar .card-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid var(--borda);
+}
+
+.explorar .card-body {
+  padding: 1rem;
+  flex: 1;
+}
+
+.explorar .card-body h2 {
+  color: var(--oceano);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.explorar .card-body p {
+  font-size: 0.9rem;
+  color: var(--cinza);
+  margin-bottom: 0.25rem;
+}
+
+.btn-salvar {
+  margin: 0 1rem 1rem;
+  padding: 0.7rem;
+  background: var(--coral);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.btn-salvar:hover {
+  opacity: 0.88;
+}
