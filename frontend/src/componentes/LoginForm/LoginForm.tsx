@@ -9,7 +9,7 @@ import "@/componentes/LoginForm/LoginForm.css";
 
 export default function LoginForm()
 {
-    const [email, setEmail] = useState("");
+    const [usuario, setUsuario] = useState("");
     const [senha, setSenha] = useState("");
     const router = useRouter();
 
@@ -17,7 +17,7 @@ export default function LoginForm()
     {
         e.preventDefault();
 
-        const result = loginSchema.safeParse({ email, senha });
+        const result = loginSchema.safeParse({ usuario, senha });
 
         if (!result.success) {
             toast.error(result.error.issues[0].message);
@@ -25,7 +25,7 @@ export default function LoginForm()
         }
 
         try {
-            await login({ email, senha });
+            await login({ usuario, senha });
 
             toast.success("Login realizado");
 
@@ -42,11 +42,11 @@ export default function LoginForm()
             <h1>Entrar</h1>
             <div className="div-input">
                 <input
-                    type="email"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    placeholder="Email"
-                    aria-label="Email"
+                    type="text"
+                    value={usuario}
+                    onChange={(e) => setUsuario(e.target.value)}
+                    placeholder="Usuário"
+                    aria-label="Usuário"
                 />
             </div>
             <div className="div-input">

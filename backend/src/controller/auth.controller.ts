@@ -26,9 +26,9 @@ export class AuthController {
 
     async login(req: Request, res: Response) {
         try {
-            const { email, senha } = req.body;
+            const { usuario, senha } = req.body;
 
-            const resposta = await authService.login(email, senha);
+            const resposta = await authService.login(usuario, senha);
 
             res.cookie("token", resposta.token,
                 {

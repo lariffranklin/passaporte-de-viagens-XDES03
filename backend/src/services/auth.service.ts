@@ -35,10 +35,10 @@ export class AuthService {
         };
     }
 
-    async login(email: string, senha: string) {
+    async login(usuario: string, senha: string) {
 
         const user = await prisma.user.findUnique({
-            where: { email }
+            where: { usuario }
         });
 
         if (!user) {
