@@ -5,6 +5,3 @@ node_modules
 /generated/prisma
 
 *.db
-
-# Arquivo de instrucoes do assistente (nao faz parte do projeto)
-CLAUDE.md
